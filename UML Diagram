@@ -1,0 +1,49 @@
+@startuml
+left to right direction
+
+actor "Public User" as User
+actor "Rescue Team" as Rescue
+actor "Admin" as Admin
+
+rectangle "AI-Based Hyperlocal Flood Risk Prediction and Smart Evacuation System" {
+
+usecase "Register / Login" as UC1
+usecase "View Flood Risk" as UC2
+usecase "Weather Monitoring" as UC3
+usecase "Receive Flood Alerts" as UC4
+usecase "View Evacuation Routes" as UC5
+usecase "Find Emergency Shelters" as UC6
+usecase "Submit SOS Request" as UC7
+
+usecase "View Emergency Requests" as UC8
+usecase "Manage Rescue Operations" as UC9
+usecase "Update Rescue Status" as UC10
+
+usecase "Manage Users" as UC11
+usecase "Manage Rescue Teams" as UC12
+usecase "Manage Shelters" as UC13
+usecase "Monitor Flood Predictions" as UC14
+usecase "Generate Reports" as UC15
+}
+
+User --> UC1
+User --> UC2
+User --> UC3
+User --> UC4
+User --> UC5
+User --> UC6
+User --> UC7
+
+Rescue --> UC1
+Rescue --> UC8
+Rescue --> UC9
+Rescue --> UC10
+
+Admin --> UC1
+Admin --> UC11
+Admin --> UC12
+Admin --> UC13
+Admin --> UC14
+Admin --> UC15
+
+@enduml
